@@ -9,3 +9,7 @@
 * [FIRST Robotics Resource Center (WPI)](http://first.wpi.edu/)
 
 * [think tank (WPI)](http://thinktank.wpi.edu)
+
+* [OGRE - Object-oriented Graphics Rendering Engine](http://www.ogre3d.org/)
+
+* [Bullet Physics Library](http://bulletphysics.org/) Real-time physics simulation
