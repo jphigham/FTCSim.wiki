@@ -13,3 +13,7 @@
 * [OGRE - Object-oriented Graphics Rendering Engine](http://www.ogre3d.org/)
 
 * [Bullet Physics Library](http://bulletphysics.org/) Real-time physics simulation
+
+* [The Orocos Project](http://www.orocos.org/) Open robot control software
+
+* [KDL - Kinematics and Dynamics Library](http://www.orocos.org/kdl)
