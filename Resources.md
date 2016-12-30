@@ -17,3 +17,5 @@
 * [The Orocos Project](http://www.orocos.org/) Open robot control software
 
 * [KDL - Kinematics and Dynamics Library](http://www.orocos.org/kdl)
+
+* [COLLADA](https://www.khronos.org/collada/) 3D asset exchange schema
