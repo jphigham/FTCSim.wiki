@@ -19,3 +19,5 @@
 * [KDL - Kinematics and Dynamics Library](http://www.orocos.org/kdl)
 
 * [COLLADA](https://www.khronos.org/collada/) 3D asset exchange schema
+
+* [vrep - Copellia Robotics](http://www.v-rep.eu/)
