@@ -1,12 +1,16 @@
 * [ROS - Robot Operating System](http://www.ros.org/)
 
-* [lists.ros.org](http://lists.ros.org/)
+  * [lists.ros.org](http://lists.ros.org/)
 
-* [discourse.ros.org](https://discourse.ros.org/)
+  * [discourse.ros.org](https://discourse.ros.org/)
 
-* [ROS 2](https://github.com/ros2/ros2/wiki)
+  * [ROS 2](https://github.com/ros2/ros2/wiki)
 
 * [Gazebo - Robot Simulation](http://gazebosim.org/)
+
+  * [SDF](http://sdformat.org/)
+
+  * [Ignition](http://ignitionrobotics.org/)
 
 * [FRCSim](http://first.wpi.edu/FRC/roborio/release/simulation/)
 
