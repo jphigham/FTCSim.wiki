@@ -1,5 +1,7 @@
 * [ROS - Robot Operating System](http://www.ros.org/)
 
+* [discourse.ros.org](https://discourse.ros.org/)
+
 * [ROS 2](https://github.com/ros2/ros2/wiki)
 
 * [Gazebo - Robot Simulation](http://gazebosim.org/)
