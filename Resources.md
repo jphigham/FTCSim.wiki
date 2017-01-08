@@ -1,5 +1,9 @@
 * [ROS - Robot Operating System](http://www.ros.org/)
 
+  * [ROS Documentation (wiki)](http://wiki.ros.org/)
+
+  * [ROS Answers](http://answers.ros.org/)
+
   * [lists.ros.org](http://lists.ros.org/)
 
   * [discourse.ros.org](https://discourse.ros.org/)
@@ -8,9 +12,19 @@
 
 * [Gazebo - Robot Simulation](http://gazebosim.org/)
 
+  * [Gazebo wiki](https://bitbucket.org/osrf/gazebo/wiki/Home)
+
+  * [Gazebo Answers](http://answers.gazebosim.org/)
+
+  * [Gazebo Issues](https://bitbucket.org/osrf/gazebo/issues)
+
   * [SDF](http://sdformat.org/)
 
   * [Ignition](http://ignitionrobotics.org/)
+
+* [OSRF - Open Source Robotics Foundation](http://www.osrfoundation.org/)
+
+  * [osrf - Bitbucket](https://bitbucket.org/osrf/)
 
 * [FRCSim](http://first.wpi.edu/FRC/roborio/release/simulation/)
 
