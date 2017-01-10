@@ -28,6 +28,8 @@
 
 * [FRCSim](http://first.wpi.edu/FRC/roborio/release/simulation/)
 
+* [osrf/ftcsim](https://bitbucket.org/osrf/ftcsim)
+
 * [BXD - Autodesk Built By Design](http://bxd.autodesk.com/)
 
 * [FIRST Robotics Resource Center (WPI)](http://first.wpi.edu/)
