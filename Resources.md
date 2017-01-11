@@ -26,7 +26,11 @@
 
   * [osrf - Bitbucket](https://bitbucket.org/osrf/)
 
-* [FRCSim](http://first.wpi.edu/FRC/roborio/release/simulation/)
+* FRCSim
+
+  * [FRCSim 2016](http://first.wpi.edu/FRC/roborio/release/simulation/)
+
+  * [FRCSim 2017](http://wpilib.screenstepslive.com/s/4485/m/23353)
 
 * [osrf/ftcsim](https://bitbucket.org/osrf/ftcsim)
 
