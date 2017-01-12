@@ -26,19 +26,23 @@
 
   * [osrf - Bitbucket](https://bitbucket.org/osrf/)
 
-* FRCSim
+* WPI
 
-  * [FRCSim 2016](http://first.wpi.edu/FRC/roborio/release/simulation/)
+  * [FIRST Robotics Resource Center (WPI)](http://first.wpi.edu/)
 
-  * [FRCSim 2017](http://wpilib.screenstepslive.com/s/4485/m/23353)
+  * [think tank (WPI)](http://thinktank.wpi.edu)
+
+  * FRCSim
+
+    * [FRCSim 2016](http://first.wpi.edu/FRC/roborio/release/simulation/)
+
+    * [FRCSim 2017](http://wpilib.screenstepslive.com/s/4485/m/23353)
+
+  * [WPILib Suite](https://github.com/wpilibsuite)
 
 * [osrf/ftcsim](https://bitbucket.org/osrf/ftcsim)
 
 * [BXD - Autodesk Built By Design](http://bxd.autodesk.com/)
-
-* [FIRST Robotics Resource Center (WPI)](http://first.wpi.edu/)
-
-* [think tank (WPI)](http://thinktank.wpi.edu)
 
 * [OGRE - Object-oriented Graphics Rendering Engine](http://www.ogre3d.org/)
 
