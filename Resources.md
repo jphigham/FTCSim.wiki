@@ -10,6 +10,10 @@
 
   * [ROS 2](https://github.com/ros2/ros2/wiki)
 
+  * rosjava_core [wiki](http://wiki.ros.org/rosjava) [repo](https://github.com/rosjava/rosjava_core)
+
+  * android_core [wiki](http://wiki.ros.org/android) [repo](https://github.com/rosjava/android_core)
+
 * [Gazebo - Robot Simulation](http://gazebosim.org/)
 
   * [Gazebo wiki](https://bitbucket.org/osrf/gazebo/wiki/Home)
