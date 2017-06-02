@@ -2,6 +2,8 @@
 
   * [ROS Documentation (wiki)](http://wiki.ros.org/)
 
+  * [ROS/StartGuide](http://wiki.ros.org/ROS/StartGuide) [ROS/Introduction](http://wiki.ros.org/ROS/Introduction)
+
   * [ROS Answers](http://answers.ros.org/)
 
   * [lists.ros.org](http://lists.ros.org/)
