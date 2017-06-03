@@ -38,7 +38,11 @@
 
   * [think tank (WPI)](http://thinktank.wpi.edu)
 
+  * [WPILib](http://wp.wpi.edu/wpilib/)
+
   * FRCSim
+
+    * [FRCSim YouTube Playlist](https://www.youtube.com/watch?list=PLhwpRbR67J4YWbKwwq5lje9dFiIHdBOm8&v=z5jWFFQizxA)
 
     * [FRCSim 2016](http://first.wpi.edu/FRC/roborio/release/simulation/)
 
