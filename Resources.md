@@ -50,6 +50,10 @@
 
   * [WPILib Suite](https://github.com/wpilibsuite)
 
+  * [FTC Jenkins](http://frcjenkins.wpi.edu/)
+
+  * [WPILib Suite Travis CI](https://travis-ci.org/wpilibsuite)
+
 * [osrf/ftcsim](https://bitbucket.org/osrf/ftcsim)
 
 * [BXD - Autodesk Built By Design](http://bxd.autodesk.com/)
