@@ -32,6 +32,9 @@
 
   * [osrf - Bitbucket](https://bitbucket.org/osrf/)
 
+  * OSRF FRC 2016 Competition - [video](https://www.youtube.com/watch?v=8Ix4i857KuI) - [blog post](http://gazebosim.org/blog/newsletter_2)   
+Gazebo simulation of the FRC 2016 competition, with custom (unrealistic) robots built using Gazebo and ROS tools.
+
 * WPI
 
   * [FIRST Robotics Resource Center (WPI)](http://first.wpi.edu/)
