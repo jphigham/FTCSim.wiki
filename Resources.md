@@ -28,6 +28,10 @@
 
   * [Ignition](http://ignitionrobotics.org/)
 
+  * [Creo Mechanism to URDF](http://wiki.icub.org/wiki/Creo_Mechanism_to_URDF)
+
+  * [SimMechanics to URDF](https://github.com/robotology/simmechanics-to-urdf)
+
 * [OSRF - Open Source Robotics Foundation](http://www.osrfoundation.org/)
 
   * [osrf - Bitbucket](https://bitbucket.org/osrf/)
