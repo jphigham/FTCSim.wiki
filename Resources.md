@@ -24,6 +24,8 @@
 
   * [Gazebo Issues](https://bitbucket.org/osrf/gazebo/issues)
 
+  * [URDF in Gazebo](http://gazebosim.org/tutorials/?tut=ros_urdf) (tutorial)
+
   * [SDF](http://sdformat.org/)
 
   * [Ignition](http://ignitionrobotics.org/)
