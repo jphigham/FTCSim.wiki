@@ -32,6 +32,8 @@
 
   * [SimMechanics to URDF](https://github.com/robotology/simmechanics-to-urdf)
 
+  * [PTC Creo - MATLAB & Simulink](http://www.mathworks.com/help/physmod/smlink/creo-proengineer.html)
+
 * [OSRF - Open Source Robotics Foundation](http://www.osrfoundation.org/)
 
   * [osrf - Bitbucket](https://bitbucket.org/osrf/)
