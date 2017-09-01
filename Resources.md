@@ -24,7 +24,7 @@
 
   * [Gazebo Issues](https://bitbucket.org/osrf/gazebo/issues)
 
-  * [Gazebo tutorials](http://gazebosim.org/tutorials/?tut=ros_overview) - [Tutorial - ROS integration overview](http://gazebosim.org/tutorials/?tut=ros_overview)
+  * [Gazebo tutorials](http://gazebosim.org/tutorials/?tut=ros_overview) - [Tutorial: ROS integration overview](http://gazebosim.org/tutorials/?tut=ros_overview)
 
   * Robot model
 
