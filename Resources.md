@@ -24,17 +24,21 @@
 
   * [Gazebo Issues](https://bitbucket.org/osrf/gazebo/issues)
 
-  * [URDF in Gazebo](http://gazebosim.org/tutorials/?tut=ros_urdf) (tutorial)
+  * Robot model
 
-  * [SDF](http://sdformat.org/)
+    * [urdf wiki](http://wiki.ros.org/urdf) ([robot_model](http://wiki.ros.org/robot_model) being [deprecated?](https://github.com/ros/robot_model/issues/195))
 
-  * [Ignition](http://ignitionrobotics.org/)
+    * [URDF in Gazebo](http://gazebosim.org/tutorials/?tut=ros_urdf) (tutorial)
 
-  * [Creo Mechanism to URDF](http://wiki.icub.org/wiki/Creo_Mechanism_to_URDF)
+    * [SDF](http://sdformat.org/)
 
-  * [SimMechanics to URDF](https://github.com/robotology/simmechanics-to-urdf)
+    * [Ignition](http://ignitionrobotics.org/)
 
-  * [PTC Creo - MATLAB & Simulink](http://www.mathworks.com/help/physmod/smlink/creo-proengineer.html)
+    * [Creo Mechanism to URDF](http://wiki.icub.org/wiki/Creo_Mechanism_to_URDF)
+
+    * [SimMechanics to URDF](https://github.com/robotology/simmechanics-to-urdf)
+
+    * [PTC Creo - MATLAB & Simulink](http://www.mathworks.com/help/physmod/smlink/creo-proengineer.html)
 
 * [OSRF - Open Source Robotics Foundation](http://www.osrfoundation.org/)
 
