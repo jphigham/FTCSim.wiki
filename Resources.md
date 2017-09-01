@@ -53,7 +53,7 @@ Gazebo simulation of the FRC 2016 competition, with custom (unrealistic) robots 
 
   * [think tank (WPI)](http://thinktank.wpi.edu)
 
-  * [WPILib](http://wp.wpi.edu/wpilib/)
+  * [WPILib](http://wp.wpi.edu/wpilib/) - [WPILib YouTube channel](https://github.com/jphigham/FTCSim.wiki.git)
 
   * FRCSim
 
