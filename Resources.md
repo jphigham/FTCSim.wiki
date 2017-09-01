@@ -24,6 +24,8 @@
 
   * [Gazebo Issues](https://bitbucket.org/osrf/gazebo/issues)
 
+  * [Gazebo tutorials](http://gazebosim.org/tutorials/?tut=ros_overview) - [Tutorial - ROS integration overview](http://gazebosim.org/tutorials/?tut=ros_overview)
+
   * Robot model
 
     * [urdf wiki](http://wiki.ros.org/urdf) ([robot_model](http://wiki.ros.org/robot_model) being [deprecated?](https://github.com/ros/robot_model/issues/195))
