@@ -86,3 +86,7 @@ Gazebo simulation of the FRC 2016 competition, with custom (unrealistic) robots 
 * [COLLADA](https://www.khronos.org/collada/) 3D asset exchange schema
 
 * [vrep - Copellia Robotics](http://www.v-rep.eu/)
+
+* [Amazon RoboMaker](https://aws.amazon.com/robomaker)
+
+* Google Cloud Robotics Platform
