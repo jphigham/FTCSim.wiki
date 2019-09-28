@@ -67,7 +67,7 @@ Gazebo simulation of the FRC 2016 competition, with custom (unrealistic) robots 
 
   * [WPILib Suite](https://github.com/wpilibsuite)
 
-  * [FTC Jenkins](http://frcjenkins.wpi.edu/)
+  * [FRC Jenkins](http://frcjenkins.wpi.edu/)
 
   * [WPILib Suite Travis CI](https://travis-ci.org/wpilibsuite)
 
